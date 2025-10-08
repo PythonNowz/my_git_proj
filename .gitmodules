@@ -1,0 +1,3 @@
+[submodule "modules/PX4-SITL_gazebo-classic"]
+	path = modules/PX4-SITL_gazebo-classic
+	url = https://github.com/PX4/PX4-SITL_gazebo-classic.git
